@@ -1,0 +1,9 @@
+ticketID,employeeID,employeeName,positionTier,requestType,importance,dueDate,timestamp,status,score,description
+T7001,E801,Jatin Rao,4,COMPLIANCE,5,+3,-7200,PENDING,0,Initially reported as severe policy violation
+T7002,E802,Kavya Nair,3,PAYROLL,4,+4,-10800,PENDING,0,Payslip error
+T7003,E803,Lalit Jain,2,BENEFITS,3,+6,-14400,PENDING,0,Insurance claim
+T7004,E804,Mona Das,3,IT_ACCESS,3,+8,-18000,PENDING,0,Access request
+T7005,E805,Nitin Roy,1,LEAVE_POLICY,2,+12,-21600,PENDING,0,Leave query
+T7006,E806,Opal Singh,4,PAYROLL,3,+5,-25200,PENDING,0,Tax proof submission
+T7007,E807,Piyush Rao,2,IT_ACCESS,2,+15,-28800,PENDING,0,Mouse replacement
+T7008,E808,Qadir Ali,3,LEAVE_POLICY,1,+21,-32400,PENDING,0,Holiday question

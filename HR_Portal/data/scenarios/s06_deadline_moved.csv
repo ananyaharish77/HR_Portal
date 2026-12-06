@@ -1,0 +1,9 @@
+ticketID,employeeID,employeeName,positionTier,requestType,importance,dueDate,timestamp,status,score,description
+T6001,E701,Bhavna Shah,3,PAYROLL,4,+4,-7200,PENDING,0,Reimbursement delay
+T6002,E702,Chirag Soni,2,COMPLIANCE,3,+6,-10800,PENDING,0,Policy breach query
+T6003,E703,Dhruv Arora,3,BENEFITS,3,+25,-14400,PENDING,0,Medical claim awaiting approval
+T6004,E704,Eesha Rao,4,IT_ACCESS,3,+8,-18000,PENDING,0,VPN token expired
+T6005,E705,Faisal Mir,2,LEAVE_POLICY,2,+12,-21600,PENDING,0,Leave clarification
+T6006,E706,Geeta Pai,1,LEAVE_POLICY,1,+20,-25200,PENDING,0,Probation question
+T6007,E707,Himanshu Dey,5,PAYROLL,3,+5,-28800,PENDING,0,Deduction query
+T6008,E708,Ira Sen,3,IT_ACCESS,2,+15,-32400,PENDING,0,Software access

@@ -1,0 +1,11 @@
+ticketID,employeeID,employeeName,positionTier,requestType,importance,dueDate,timestamp,status,score,description
+T2001,E301,Kiran Das,3,LEAVE_POLICY,2,+12,-7200,PENDING,0,Leave policy question
+T2002,E302,Tara Menon,2,BENEFITS,3,+8,-10800,PENDING,0,Meal card top-up not reflected
+T2003,E303,Dev Malhotra,4,IT_ACCESS,2,+10,-14400,PENDING,0,Request for second monitor
+T2004,E304,Ritu Sen,1,LEAVE_POLICY,1,+22,-18000,PENDING,0,Probation leave rules
+T2005,E305,Omar Khan,3,PAYROLL,3,+5,-21600,PENDING,0,Reimbursement pending for travel
+T2006,E306,Sia Bhatt,2,BENEFITS,2,+15,-25200,PENDING,0,Gym reimbursement query
+T2007,E307,Yash Patil,3,IT_ACCESS,3,+6,-28800,PENDING,0,Email quota full
+T2008,E308,Anu George,2,LEAVE_POLICY,1,+28,-32400,PENDING,0,Holiday calendar clarification
+T2009,E309,Jay Shah,4,PAYROLL,4,+4,-36000,PENDING,0,Incorrect tax deduction in payslip
+T2010,E310,Nina Roy,1,IT_ACCESS,2,+9,-39600,PENDING,0,Need access to training portal

@@ -1,0 +1,7 @@
+ticketID,employeeID,employeeName,positionTier,requestType,importance,dueDate,timestamp,status,score,description
+T5001,E601,Vani Kapoor,3,BENEFITS,3,+20,-7200,PENDING,0,Benefit query submitted first, later deadline
+T5002,E602,Wasim Ahmed,3,BENEFITS,3,+10,-10800,PENDING,0,Identical benefit query, earlier deadline
+T5003,E603,Xena Dsouza,2,LEAVE_POLICY,1,+25,-14400,PENDING,0,Leave question
+T5004,E604,Yusuf Ali,1,IT_ACCESS,1,+28,-18000,PENDING,0,Account unlock
+T5005,E605,Zara Khan,4,PAYROLL,4,+6,-21600,PENDING,0,Payslip correction
+T5006,E606,Arun Pillai,3,COMPLIANCE,3,+9,-25200,PENDING,0,Ethics training reminder
