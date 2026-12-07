@@ -1,0 +1,11 @@
+flowchart TD
+  A[PUT api ticket id] --> B{HR session?}
+  B -- no --> X[403 Forbidden]
+  B -- yes --> C[hash lookup O 1]
+  C -- missing --> Y[404 Not found]
+  C -- found --> D[validate importance and date]
+  D -- invalid --> Z[400 error message]
+  D -- ok --> E[recompute score]
+  E --> F[heapUpdateKey up or down O log n]
+  F --> G[autosave tickets.csv]
+  G --> H[200 JSON with old and new rank]

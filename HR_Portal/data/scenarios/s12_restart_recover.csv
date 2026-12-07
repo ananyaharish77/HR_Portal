@@ -1,0 +1,7 @@
+ticketID,employeeID,employeeName,positionTier,requestType,importance,dueDate,timestamp,status,score,description
+T12001,E970,Persist One,3,COMPLIANCE,5,+2,-7200,PENDING,0,Will survive a restart
+T12002,E971,Persist Two,2,PAYROLL,4,+3,-10800,PENDING,0,Will survive a restart
+T12003,E972,Persist Three,4,BENEFITS,3,+7,-14400,PENDING,0,Will survive a restart
+T12004,E973,Persist Four,1,LEAVE_POLICY,1,+20,-18000,PENDING,0,Will survive a restart
+T12005,E974,Persist Five,3,IT_ACCESS,2,+10,-21600,PENDING,0,Will survive a restart
+T12006,E975,Persist Six,5,PAYROLL,4,+4,-25200,PENDING,0,Will survive a restart
