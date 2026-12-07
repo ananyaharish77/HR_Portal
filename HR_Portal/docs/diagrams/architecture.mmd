@@ -1,9 +1,0 @@
-flowchart LR
-  B[Browser HTML CSS JS] -- JSON over HTTP --> R[routes.c]
-  R --> A[auth.c]
-  R --> S[ticket_service.c]
-  S --> H[heap.c Max-Heap]
-  S --> T[hashtable.c ID to index]
-  S --> P[persistence.c CSV and audit log]
-  H --> C[scoring.c]
-  H -. heapSwap updates .-> T

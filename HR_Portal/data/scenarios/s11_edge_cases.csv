@@ -1,4 +1,0 @@
-ticketID,employeeID,employeeName,positionTier,requestType,importance,dueDate,timestamp,status,score,description
-T9001,E960,Edge Case One,3,PAYROLL,3,+5,-7200,PENDING,0,Original ticket for the duplicate test
-T9002,E961,Edge Case Two,2,BENEFITS,2,+9,-10800,PENDING,0,Second ticket
-T9003,E962,Edge Case Three,4,COMPLIANCE,4,+3,-14400,PENDING,0,Third ticket
