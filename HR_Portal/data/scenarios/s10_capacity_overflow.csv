@@ -1,6 +1,0 @@
-ticketID,employeeID,employeeName,positionTier,requestType,importance,dueDate,timestamp,status,score,description
-T10001,E950,Seed Ticket One,3,PAYROLL,3,+5,-7200,PENDING,0,Seed ticket
-T10002,E951,Seed Ticket Two,2,BENEFITS,2,+9,-10800,PENDING,0,Seed ticket
-T10003,E952,Seed Ticket Three,4,COMPLIANCE,3,+7,-14400,PENDING,0,Seed ticket
-T10004,E953,Seed Ticket Four,1,LEAVE_POLICY,1,+20,-18000,PENDING,0,Seed ticket
-T10005,E954,Seed Ticket Five,3,IT_ACCESS,2,+11,-21600,PENDING,0,Seed ticket

@@ -1,7 +1,0 @@
-ticketID,employeeID,employeeName,positionTier,requestType,importance,dueDate,timestamp,status,score,description
-T4001,E501,Rajiv Menon,5,IT_ACCESS,4,+5,-7200,PENDING,0,Executive requests admin access to the finance system
-T4002,E502,Pooja Verma,1,COMPLIANCE,5,+5,-10800,PENDING,0,Intern reports a compliance violation in the team
-T4003,E503,Lata Iyer,3,LEAVE_POLICY,2,+14,-14400,PENDING,0,Leave policy question
-T4004,E504,Sameer Dutt,2,BENEFITS,2,+18,-18000,PENDING,0,Benefit enrolment deadline
-T4005,E505,Tina Paul,4,PAYROLL,3,+9,-21600,PENDING,0,Payslip query
-T4006,E506,Umesh Rao,3,IT_ACCESS,2,+20,-25200,PENDING,0,Keyboard replacement
