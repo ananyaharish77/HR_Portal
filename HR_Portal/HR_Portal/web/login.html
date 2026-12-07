@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in - HR Triage</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="login">
+<div class="login-box">
+  <h1 id="loginTitle">Sign in</h1>
+  <form class="card" id="loginForm">
+    <div class="field"><label for="userID">User ID</label><input id="userID" autocomplete="username" required></div>
+    <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div>
+    <p id="loginError" role="alert" style="color:var(--crit);margin:0 0 .75rem"></p>
+    <button class="btn primary" type="submit">Sign in</button>
+    <a class="btn ghost" href="/">Back</a>
+  </form>
+</div>
+<script src="/js/api.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

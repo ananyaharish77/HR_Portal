@@ -1,0 +1,33 @@
+HR_Portal/
+|-- Makefile                  build rules: server, console, test, debug, run, clean
+|-- README.md                 how to build and run
+|-- requirements.txt          software checklist
+|-- structure.txt             this file
+|-- src/
+|   |-- config.h              constants and score weights
+|   |-- types.h               Complaint struct, enums, ErrorCode
+|   |-- scoring.h/.c          priority score + tie-break comparator + date maths
+|   |-- heap.h/.c             hand-coded Max-Heap (insert, extractMax, removeAt, updateKey)
+|   |-- hashtable.h/.c        chained hash table: ticketID -> heapIndex
+|   |-- validators.h/.c       input validation, error messages, HTTP status mapping
+|   |-- ticket_service.h/.c   business rules; owns the heap, hash index and resolved archive
+|   |-- persistence.h/.c      tickets.csv load/save, resolved_audit.log
+|   |-- scenarios.h/.c        12 preset demo scenarios (+ reset to baseline)
+|   |-- auth.h/.c             users.csv login, sessions, salted hash
+|   |-- json_out.h/.c         JSON writer, flat JSON reader, heap/hash dump
+|   |-- routes.h/.c           sockets, HTTP parsing, static files, /api endpoints
+|   |-- main.c                web server entry point
+|   `-- console_main.c        menu-driven console fallback
+|-- data/
+|   |-- tickets.csv           live tickets (autosaved)
+|   |-- users.csv             demo accounts
+|   |-- resolved_audit.log    append-only audit trail
+|   `-- scenarios/            s01 ... s12 datasets
+|-- web/
+|   |-- index.html, login.html
+|   |-- employee/             submit, track, my-tickets
+|   |-- hr/                   dashboard, queue, ticket, breaches, topk, audit, scenarios, heap-viz
+|   |-- css/style.css
+|   `-- js/                   api, auth, ui, employee, hr, heapviz
+|-- tests/                    test_scoring, test_hashtable, test_heap, test_service
+`-- docs/                     architecture.md, complexity.md, viva_notes.md, diagrams/

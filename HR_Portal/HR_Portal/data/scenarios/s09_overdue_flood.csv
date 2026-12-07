@@ -1,0 +1,15 @@
+ticketID,employeeID,employeeName,positionTier,requestType,importance,dueDate,timestamp,status,score,description
+T9101,E911,Anita Rao,3,PAYROLL,5,-6,-7200,PENDING,0,Salary dispute open for a week
+T9102,E912,Bharat Jha,2,PAYROLL,4,-5,-10800,PENDING,0,Bonus delay
+T9103,E913,Chitra Nair,4,COMPLIANCE,4,-4,-14400,PENDING,0,Compliance investigation overdue
+T9104,E914,Dinesh Rao,3,BENEFITS,3,-3,-18000,PENDING,0,Claim stuck
+T9105,E915,Eva Thomas,1,IT_ACCESS,2,-2,-21600,PENDING,0,Access request ignored
+T9106,E916,Firoz Khan,3,PAYROLL,3,-2,-25200,PENDING,0,Reimbursement overdue
+T9107,E917,Gauri Pai,2,LEAVE_POLICY,2,-1,-28800,PENDING,0,Leave balance mismatch
+T9108,E918,Harsh Vora,4,COMPLIANCE,3,-1,-32400,PENDING,0,Policy review overdue
+T9109,E919,Isha Rao,3,BENEFITS,2,+0,-36000,PENDING,0,Due today: benefit letter
+T9110,E920,Jeevan Raj,2,IT_ACCESS,3,+0,-39600,PENDING,0,Due today: laptop swap
+T9111,E921,Komal Sen,3,PAYROLL,3,+1,-43200,PENDING,0,Due tomorrow: payslip fix
+T9112,E922,Lokesh Rao,1,LEAVE_POLICY,1,+14,-46800,PENDING,0,Not urgent
+T9113,E923,Madhu Iyer,2,BENEFITS,1,+20,-50400,PENDING,0,Not urgent
+T9114,E924,Naveen Rao,3,IT_ACCESS,1,+25,-54000,PENDING,0,Not urgent
